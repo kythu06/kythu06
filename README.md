@@ -152,11 +152,11 @@ The tools below are the ones I use most while building toward stronger backend d
     <td width="50%" valign="top">
       <strong>🎓 50% Talent Scholarship — FPT University (2024)</strong><br /><br />
       Awarded the <strong>50% Full-Program Talent Scholarship</strong> (<em>Học bổng Tài năng — 50% học phí toàn khoá học</em>) at <strong>FPT University Ho Chi Minh City</strong>.<br /><br />
-      • <strong>Excellent Student</strong> (<em>Sinh viên Xuất sắc</em>) — Fall 2025<br />
+      • <strong>Excellent Student — TOP 100 Student Achievement Awards</strong> (<em>Sinh viên Xuất sắc</em>) — Fall 2025<br />
       • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Spring 2026 &amp; Summer 2025<br /><br />
       View official certificates in <a href="https://github.com/kythu06/Certificate"><strong>kythu06/Certificate</strong></a>.<br /><br />
       <img src="https://img.shields.io/badge/FPT%20University-50%25%20Scholarship-C9A227?style=flat" alt="50% Scholarship badge" />
-      <img src="https://img.shields.io/badge/Honor-Excellent%20Student-E10600?style=flat" alt="Excellent Student badge" />
+      <img src="https://img.shields.io/badge/TOP%20100-Student%20Achievement%20Awards-E10600?style=flat" alt="TOP 100 Student Achievement Awards badge" />
       <img src="https://img.shields.io/badge/Cohort-FPTU%202024-0A0A0A?style=flat" alt="FPTU 2024 badge" />
     </td>
   </tr>
