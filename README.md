@@ -80,38 +80,42 @@ Three areas I am actively sharpening this year, with backend depth as the base a
 
 The tools below are the ones I use most while building toward stronger backend depth, cleaner frontend work, and safer delivery.
 
-### **Core Backend**
+**Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET-E10600?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET badge" />
-  <img src="https://img.shields.io/badge/C%23-0A0A0A?style=for-the-badge&logo=csharp&logoColor=E10600" alt="C Sharp badge" />
-  <img src="https://img.shields.io/badge/Java-171717?style=for-the-badge&logo=openjdk&logoColor=C9A227" alt="Java badge" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-E10600?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot badge" />
-  <img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=C9A227" alt="Python badge" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,java,python,js,ts&theme=dark" alt="Languages: C#, Java, Python, JavaScript, TypeScript" />
+  </a>
 </p>
 
-### **Database & ORM**
+**Backend & Frameworks**
 
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-E10600?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server badge" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-0A0A0A?style=for-the-badge&logo=.net&logoColor=E10600" alt="Entity Framework Core badge" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=dotnet,spring,fastapi&theme=dark" alt="Backend and Frameworks: ASP.NET, Spring Boot, FastAPI" />
+  </a>
 </p>
 
-### **Frontend Path**
+**Database & ORM**
 
-<p>
-  <img src="https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=E10600" alt="React badge" />
-  <img src="https://img.shields.io/badge/JavaScript-C9A227?style=for-the-badge&logo=javascript&logoColor=0A0A0A" alt="JavaScript badge" />
-  <img src="https://img.shields.io/badge/HTML5-E10600?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 badge" />
-  <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=for-the-badge&logo=css3&logoColor=E10600" alt="CSS3 badge" />
+<p align="center">
+  <img src="./assets/icons/database.svg" alt="Database and ORM: SQL Server, Entity Framework Core" />
 </p>
 
-### **Tools and Workflow**
+**Frontend**
 
-<p>
-  <img src="https://img.shields.io/badge/Git-E10600?style=for-the-badge&logo=git&logoColor=white" alt="Git badge" />
-  <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=C9A227" alt="GitHub badge" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-171717?style=for-the-badge&logo=visualstudiocode&logoColor=E10600" alt="Visual Studio Code badge" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" alt="Frontend: React, HTML5, CSS3" />
+  </a>
+</p>
+
+**Tools & Workflow**
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Tools and Workflow: Git, GitHub, Visual Studio Code, Docker" />
+  </a>
 </p>
 
 ---
@@ -121,12 +125,62 @@ The tools below are the ones I use most while building toward stronger backend d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>50% Scholarship</strong><br /><br />
-      Recognized by FPT University for academic performance and consistent learning.
+      <img src="./assets/highlights/seal-hackathon-2026.jpg" width="100%" alt="3rd Prize SEAL Hackathon 2026 — Nguyễn Lê Kỳ Thư (Team VETERAN)" /><br /><br />
+      <strong>🏆 3rd Prize — SEAL Hackathon 2026</strong><br /><br />
+      Won <strong>3rd Prize (Giải Ba — 3.000.000 VNĐ)</strong> at the <strong>Software Engineering Agile League (SEAL) Hackathon Summer 2026</strong> (Track: <em>AI-Driven Smart Operations</em>), organized by <strong>FPT University &amp; FPT Software</strong>.<br /><br />
+      Built <a href="https://github.com/veteran-smart-ops-hackathon/iot-smart-home-ai-ops"><strong>Aegis-IoT</strong></a> with <strong>Team VETERAN</strong> (role: <em>Frontend UI/UX &amp; Data Analytics</em>) — an Autonomous 5-Layer Multi-Agent Closed-Loop IoT Operations platform powered by Gemini 2.5, LangGraph, Qdrant 1024D, TimescaleDB PG16, Fast ML, and React 19.<br /><br />
+      <img src="https://img.shields.io/badge/SEAL%20Hackathon%202026-3rd%20Prize%20Winner-C9A227?style=flat" alt="SEAL Hackathon 2026 3rd Prize badge" />
+      <img src="https://img.shields.io/badge/Team-VETERAN-E10600?style=flat" alt="Team VETERAN badge" />
+      <img src="https://img.shields.io/badge/Harness%20Score-Level%204-0A0A0A?style=flat" alt="Harness Score Level 4 badge" />
     </td>
     <td width="50%" valign="top">
-      <strong>Career Direction</strong><br /><br />
-      Growing as a backend-first fullstack developer with a long-term interest in DevSecOps.
+      <strong>🎓 50% Scholarship — FPT University</strong><br /><br />
+      Awarded a <strong>50% Academic Scholarship</strong> at <strong>FPT University Ho Chi Minh City</strong> for academic performance and consistent learning.<br /><br />
+      <strong>Academic Merit Records</strong><br />
+      • <strong>Excellent Student</strong> (<em>Sinh viên Xuất sắc</em>) — Fall 2025<br />
+      • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Spring 2026<br />
+      • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Summer 2025<br /><br />
+      View official certificates in <a href="https://github.com/kythu06/Certificate"><strong>kythu06/Certificate</strong></a>.<br /><br />
+      <img src="https://img.shields.io/badge/FPT%20University-50%25%20Scholarship-C9A227?style=flat" alt="50% Scholarship badge" />
+      <img src="https://img.shields.io/badge/Honor-Excellent%20Student-E10600?style=flat" alt="Excellent Student badge" />
+      <img src="https://img.shields.io/badge/SE203233-HCMC-0A0A0A?style=flat" alt="FPT HCMC badge" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>🚀 Career Direction</strong><br /><br />
+      Growing as a backend-first fullstack developer with a long-term interest in DevSecOps and AI-driven systems.
+    </td>
+  </tr>
+</table>
+
+---
+
+## <img src="./assets/icons/projects.svg" width="18" alt="" /> Featured Projects & Organizations
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/veteran-smart-ops-hackathon/iot-smart-home-ai-ops"><strong>iot-smart-home-ai-ops</strong></a><br />
+      <sub><code>veteran-smart-ops-hackathon</code></sub><br /><br />
+      🏆 3rd Prize @ SEAL Hackathon 2026 — Autonomous 5-Layer Multi-Agent IoT Diagnostic &amp; Closed-Loop Ops platform (Aegis-IoT).<br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=C9A227" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/LangGraph-E10600?style=flat-square" alt="LangGraph" />
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/fpt-semester5-organization"><strong>fpt-semester5-organization</strong></a><br />
+      <sub><code>GitHub Organization</code></sub><br /><br />
+      FPT University Semester 5 team project workspace:<br />
+      • <a href="https://github.com/fpt-semester5-organization/Backend">Backend</a> (C#)<br />
+      • <a href="https://github.com/fpt-semester5-organization/Frontend">Frontend</a> (TypeScript)<br />
+      • <a href="https://github.com/fpt-semester5-organization/AI-Service">AI-Service</a> (Python)<br /><br />
+      <img src="https://img.shields.io/badge/C%23%20%7C%20TS%20%7C%20Python-0A0A0A?style=flat-square" alt="Tech stack" />
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/swt302-research-paper"><strong>swt302-research-paper</strong></a><br />
+      <sub><code>GitHub Organization</code></sub><br /><br />
+      Research paper collaboration organization for the SWT302 course at FPT University HCMC.<br /><br />
+      <img src="https://img.shields.io/badge/Research-SWT302-E10600?style=flat-square" alt="SWT302 Research" />
     </td>
   </tr>
 </table>
