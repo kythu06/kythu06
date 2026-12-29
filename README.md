@@ -30,7 +30,7 @@
 
 ## <img src="./assets/icons/about.svg" width="18" alt="" /> About Me
 
-I am a second-year student at FPT University Ho Chi Minh City, building a strong backend foundation while growing toward fullstack development.
+I am a third-year student at FPT University Ho Chi Minh City, building a strong backend foundation while growing toward fullstack development.
 
 My approach is simple: think clearly, solve real problems, and turn ideas into practical results. I am currently focused on ASP.NET to build depth in backend development, with React as the next step and DevSecOps as a long-term area of growth.
 
@@ -134,20 +134,28 @@ The tools below are the ones I use most while building toward stronger backend d
       <img src="https://img.shields.io/badge/Harness%20Score-Level%204-0A0A0A?style=flat" alt="Harness Score Level 4 badge" />
     </td>
     <td width="50%" valign="top">
+      <img src="./assets/highlights/research-festival-fall-2026.jpg" width="100%" alt="3rd Prize Research Festival Fall 2026 — Student Research Competition — Nguyễn Lê Kỳ Thư" /><br /><br />
+      <strong>🥉 3rd Prize — Research Festival Fall 2026</strong><br /><br />
+      Won <strong>3rd Prize (Giải Ba — 4.000.000 VNĐ)</strong> in the <strong>IT Track (Tiểu ban Công nghệ thông tin)</strong> at the <strong>Student Research Competition (Research Festival) — Fall 2026</strong> (<em>RBL in Action: From Ideas to Impact</em>), organized by <strong>FPT University HCMC</strong>.<br /><br />
+      <strong>Research Topic:</strong> <em>"Evaluating the Run-to-Run Consistency and Docker Agreement under Partial Context of ChatGPT and Claude as Static Semantic Judges on the SWE-Mutation Benchmark"</em><br /><br />
+      <strong>Role:</strong> Dataset Preparation &amp; Prompt Engineering.<br /><br />
+      <img src="https://img.shields.io/badge/Research%20Festival%20Fall%202026-3rd%20Prize-C9A227?style=flat" alt="Research Festival Fall 2026 3rd Prize badge" />
+      <img src="https://img.shields.io/badge/Track-IT%20(CNTT)-E10600?style=flat" alt="IT Track badge" />
+      <img src="https://img.shields.io/badge/Role-Dataset%20%26%20Prompt-0A0A0A?style=flat" alt="Dataset and Prompt role badge" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong>🎓 50% Scholarship — FPT University</strong><br /><br />
       Awarded a <strong>50% Academic Scholarship</strong> at <strong>FPT University Ho Chi Minh City</strong> for academic performance and consistent learning.<br /><br />
-      <strong>Academic Merit Records</strong><br />
       • <strong>Excellent Student</strong> (<em>Sinh viên Xuất sắc</em>) — Fall 2025<br />
-      • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Spring 2026<br />
-      • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Summer 2025<br /><br />
+      • <strong>Honorable Student</strong> (<em>Sinh viên Giỏi</em>) — Spring 2026 &amp; Summer 2025<br /><br />
       View official certificates in <a href="https://github.com/kythu06/Certificate"><strong>kythu06/Certificate</strong></a>.<br /><br />
       <img src="https://img.shields.io/badge/FPT%20University-50%25%20Scholarship-C9A227?style=flat" alt="50% Scholarship badge" />
       <img src="https://img.shields.io/badge/Honor-Excellent%20Student-E10600?style=flat" alt="Excellent Student badge" />
       <img src="https://img.shields.io/badge/SE203233-HCMC-0A0A0A?style=flat" alt="FPT HCMC badge" />
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <strong>🚀 Career Direction</strong><br /><br />
       Growing as a backend-first fullstack developer with a long-term interest in DevSecOps and AI-driven systems.
     </td>
@@ -160,23 +168,32 @@ The tools below are the ones I use most while building toward stronger backend d
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/veteran-smart-ops-hackathon/iot-smart-home-ai-ops"><strong>iot-smart-home-ai-ops</strong></a><br />
       <sub><code>veteran-smart-ops-hackathon</code></sub><br /><br />
       🏆 3rd Prize @ SEAL Hackathon 2026 — Autonomous 5-Layer Multi-Agent IoT Diagnostic &amp; Closed-Loop Ops platform (Aegis-IoT).<br /><br />
       <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=C9A227" alt="TypeScript" />
       <img src="https://img.shields.io/badge/LangGraph-E10600?style=flat-square" alt="LangGraph" />
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/Smart-OJT-FPT/smart-ojt-fpt"><strong>smart-ojt-fpt</strong></a><br />
+      <sub><code>Smart-OJT-FPT</code></sub><br /><br />
+      Smart OJT platform repository for FPT University students.<br /><br />
+      <img src="https://img.shields.io/badge/Smart--OJT--FPT-0A0A0A?style=flat-square" alt="Smart-OJT-FPT" />
+      <img src="https://img.shields.io/badge/Project-FPT%20University-E10600?style=flat-square" alt="FPT University project" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/fpt-semester5-organization"><strong>fpt-semester5-organization</strong></a><br />
       <sub><code>GitHub Organization</code></sub><br /><br />
       FPT University Semester 5 team project workspace:<br />
-      • <a href="https://github.com/fpt-semester5-organization/Backend">Backend</a> (C#)<br />
+      • <a href="https://github.com/fpt-semester5-organization/Backend"><strong>Backend</strong></a> (C#)<br />
       • <a href="https://github.com/fpt-semester5-organization/Frontend">Frontend</a> (TypeScript)<br />
       • <a href="https://github.com/fpt-semester5-organization/AI-Service">AI-Service</a> (Python)<br /><br />
       <img src="https://img.shields.io/badge/C%23%20%7C%20TS%20%7C%20Python-0A0A0A?style=flat-square" alt="Tech stack" />
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/swt302-research-paper"><strong>swt302-research-paper</strong></a><br />
       <sub><code>GitHub Organization</code></sub><br /><br />
       Research paper collaboration organization for the SWT302 course at FPT University HCMC.<br /><br />
