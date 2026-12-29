@@ -196,7 +196,7 @@ The tools I use to design, build, and ship fullstack applications from database 
       FPT University Semester 5 team project workspace:<br />
       • <a href="https://github.com/fpt-semester5-organization/Backend"><strong>Backend</strong></a> (C#)<br />
       • <a href="https://github.com/fpt-semester5-organization/Frontend">Frontend</a> (TypeScript)<br />
-      • <a href="https://github.com/fpt-semester5-organization/AI-Service">AI-Service</a> (Python)<br /><br />
+      • <a href="https://github.com/fpt-semester5-organization/AI-Service"><strong>AI-Service</strong></a> (Python)<br /><br />
       <img src="https://img.shields.io/badge/C%23%20%7C%20TS%20%7C%20Python-0A0A0A?style=flat-square" alt="Tech stack" />
     </td>
     <td width="50%" valign="top">
