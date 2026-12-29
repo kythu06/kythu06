@@ -206,6 +206,16 @@ The tools I use to design, build, and ship fullstack applications from database 
       <img src="https://img.shields.io/badge/Research-SWT302-E10600?style=flat-square" alt="SWT302 Research" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/nqcanh/Game_Xem_Boi"><strong>Game_Xem_Boi</strong></a><br />
+      <sub><code>nqcanh</code></sub><br /><br />
+      Chua Linh 3D — Next.js Full-stack AI Fortune Telling &amp; FPT University Exterior.<br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=C9A227" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Next.js-E10600?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/3D%20%26%20AI-Full--stack-0A0A0A?style=flat-square" alt="3D and AI Full-stack" />
+    </td>
+  </tr>
 </table>
 
 ---
