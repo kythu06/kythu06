@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0A,45:E10600,100:C9A227&text=No%20Shortcuts.%20No%20Limits.%20Just%20Growth.&fontColor=ffffff&fontSize=34&fontAlignY=38&desc=ASP.NET%20%7C%20React%20%7C%20DevSecOps&descAlignY=58&animation=fadeIn" alt="Animated header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0A,45:E10600,100:C9A227&text=No%20Shortcuts.%20No%20Limits.%20Just%20Growth.&fontColor=ffffff&fontSize=34&fontAlignY=38&desc=Fullstack%20%7C%20ASP.NET%20%26%20React%20%7C%20DevSecOps&descAlignY=58&animation=fadeIn" alt="Animated header banner" />
 </p>
 
 <h1 align="center">Nguyễn Lê Kỳ Thư</h1>
 
 <p align="center">
-  <strong>Backend-Focused Fullstack Developer</strong>
+  <strong>Fullstack Developer</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=E10600&center=true&vCenter=true&width=760&lines=Learn.+Build.+Break+limits.+Repeat.;ASP.NET+today+-%3E+React+next+-%3E+DevSecOps+ahead.;Focused+on+building+results+beyond+expectations" alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=E10600&center=true&vCenter=true&width=760&lines=Learn.+Build.+Break+limits.+Repeat.;Building+end-to-end+with+ASP.NET+%26+React.;Focused+on+building+results+beyond+expectations" alt="Animated typing introduction" />
 </p>
 
 <p align="center">
   <a href="mailto:nguyenlekythu3229@gmail.com">
     <img src="https://img.shields.io/badge/Email-nguyenlekythu3229%40gmail.com-0A0A0A?style=flat-square&logo=gmail&logoColor=E10600" alt="Email badge" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-ASP.NET%20Backend-E10600?style=flat-square" alt="ASP.NET backend focus badge" />
-  <img src="https://img.shields.io/badge/Path-Fullstack%20Developer-0A0A0A?style=flat-square" alt="Fullstack developer path badge" />
+  <img src="https://img.shields.io/badge/Focus-Fullstack%20Development-E10600?style=flat-square" alt="Fullstack development focus badge" />
+  <img src="https://img.shields.io/badge/Stack-ASP.NET%20%26%20React-0A0A0A?style=flat-square" alt="ASP.NET and React stack badge" />
   <img src="https://img.shields.io/badge/Open%20To-Internship-C9A227?style=flat-square&labelColor=0A0A0A" alt="Open to internship badge" />
 </p>
 
@@ -30,23 +30,23 @@
 
 ## <img src="./assets/icons/about.svg" width="18" alt="" /> About Me
 
-I am a third-year student at FPT University Ho Chi Minh City, building a strong backend foundation while growing toward fullstack development.
+I am a third-year student at FPT University Ho Chi Minh City, focused on fullstack development — designing reliable backend services alongside intuitive, responsive user interfaces.
 
-My approach is simple: think clearly, solve real problems, and turn ideas into practical results. I am currently focused on ASP.NET to build depth in backend development, with React as the next step and DevSecOps as a long-term area of growth.
+My approach is simple: think clearly, solve real problems, and turn ideas into practical end-to-end products. I work across ASP.NET, FastAPI, and React/TypeScript, with DevSecOps as a long-term pillar for secure, reliable delivery.
 
 <table align="center">
   <tr>
     <td width="33%" valign="top">
       <strong>Now</strong><br /><br />
-      Building backend depth with ASP.NET while keeping the fullstack path in view.
+      Building complete fullstack applications across backend APIs (ASP.NET, FastAPI) and modern frontend interfaces (React, TypeScript).
     </td>
     <td width="33%" valign="top">
       <strong>Next</strong><br /><br />
-      Moving more consistently into React so the frontend side feels as deliberate as the backend side.
+      Strengthening system architecture, UI/UX polish, and performance across the full stack.
     </td>
     <td width="33%" valign="top">
       <strong>Long Game</strong><br /><br />
-      Learning DevSecOps habits early so delivery, security, and reliability grow together.
+      Integrating DevSecOps habits early so delivery, security, and reliability scale together.
     </td>
   </tr>
 </table>
@@ -55,21 +55,21 @@ My approach is simple: think clearly, solve real problems, and turn ideas into p
 
 ## <img src="./assets/icons/focus.svg" width="18" alt="" /> Current Focus
 
-Three areas I am actively sharpening this year, with backend depth as the base and fullstack growth as the direction.
+Three areas I am actively sharpening this year to build complete, reliable, end-to-end products.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>Backend Craft</strong><br /><br />
-      Building a stronger engineering base with ASP.NET and a backend-first mindset.
+      <strong>Backend Engineering</strong><br /><br />
+      Designing scalable APIs, clean architecture, and reliable data layers with ASP.NET, FastAPI, and SQL Server.
     </td>
     <td width="33%" valign="top">
-      <strong>Frontend Shift</strong><br /><br />
-      Preparing for React as the next step toward building complete end-to-end products.
+      <strong>Frontend Craft</strong><br /><br />
+      Building responsive, user-friendly interfaces with React, TypeScript, and modern web standards.
     </td>
     <td width="33%" valign="top">
       <strong>Secure Delivery</strong><br /><br />
-      Exploring DevSecOps to better understand secure, modern, production-ready workflows.
+      Exploring DevSecOps to bring CI/CD, security, and production readiness across the full stack.
     </td>
   </tr>
 </table>
@@ -78,7 +78,7 @@ Three areas I am actively sharpening this year, with backend depth as the base a
 
 ## <img src="./assets/icons/stack.svg" width="18" alt="" /> Tech Stack
 
-The tools below are the ones I use most while building toward stronger backend depth, cleaner frontend work, and safer delivery.
+The tools I use to design, build, and ship fullstack applications from database to interface.
 
 **Languages**
 
@@ -163,7 +163,7 @@ The tools below are the ones I use most while building toward stronger backend d
   <tr>
     <td colspan="2" valign="top">
       <strong>🚀 Career Direction</strong><br /><br />
-      Growing as a backend-first fullstack developer with a long-term interest in DevSecOps and AI-driven systems.
+      Growing as a fullstack developer building end-to-end products, with a long-term interest in DevSecOps and AI-driven systems.
     </td>
   </tr>
 </table>
@@ -212,7 +212,7 @@ The tools below are the ones I use most while building toward stronger backend d
 
 ## <img src="./assets/icons/activity.svg" width="18" alt="" /> GitHub Activity
 
-Building consistently through practical projects, backend exploration, and continuous learning.
+Building consistently through practical fullstack projects, research, and continuous learning.
 
 <p align="center">
   <picture>
@@ -246,7 +246,7 @@ I am open to internship opportunities and conversations with developers, teams, 
     </td>
     <td width="50%" valign="top">
       <strong>Preferred topics</strong><br /><br />
-      Backend systems, React progress, DevSecOps, and everything that helps ship better software.
+      Fullstack engineering, web architecture, DevSecOps, AI-driven products, and everything that helps ship better software.
     </td>
   </tr>
 </table>
