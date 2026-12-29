@@ -138,9 +138,10 @@ The tools below are the ones I use most while building toward stronger backend d
       <strong>🥉 3rd Prize — Research Festival Fall 2026</strong><br /><br />
       Won <strong>3rd Prize (Giải Ba — 4.000.000 VNĐ)</strong> in the <strong>IT Track (Tiểu ban Công nghệ thông tin)</strong> at the <strong>Student Research Competition (Research Festival) — Fall 2026</strong> (<em>RBL in Action: From Ideas to Impact</em>), organized by <strong>FPT University HCMC</strong>.<br /><br />
       <strong>Research Topic:</strong> <em>"Evaluating the Run-to-Run Consistency and Docker Agreement under Partial Context of ChatGPT and Claude as Static Semantic Judges on the SWE-Mutation Benchmark"</em><br /><br />
-      <strong>Role:</strong> Dataset Preparation &amp; Prompt Engineering.<br /><br />
+      <strong>Role:</strong> Dataset Preparation &amp; Prompt Engineering — <strong>Team VETERAN</strong>.<br /><br />
       <img src="https://img.shields.io/badge/Research%20Festival%20Fall%202026-3rd%20Prize-C9A227?style=flat" alt="Research Festival Fall 2026 3rd Prize badge" />
-      <img src="https://img.shields.io/badge/Track-IT%20(CNTT)-E10600?style=flat" alt="IT Track badge" />
+      <img src="https://img.shields.io/badge/Team-VETERAN-E10600?style=flat" alt="Team VETERAN badge" />
+      <img src="https://img.shields.io/badge/Track-IT%20(CNTT)-0A0A0A?style=flat" alt="IT Track badge" />
       <img src="https://img.shields.io/badge/Role-Dataset%20%26%20Prompt-0A0A0A?style=flat" alt="Dataset and Prompt role badge" />
     </td>
   </tr>
