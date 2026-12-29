@@ -154,7 +154,6 @@ The tools below are the ones I use most while building toward stronger backend d
       View official certificates in <a href="https://github.com/kythu06/Certificate"><strong>kythu06/Certificate</strong></a>.<br /><br />
       <img src="https://img.shields.io/badge/FPT%20University-50%25%20Scholarship-C9A227?style=flat" alt="50% Scholarship badge" />
       <img src="https://img.shields.io/badge/Honor-Excellent%20Student-E10600?style=flat" alt="Excellent Student badge" />
-      <img src="https://img.shields.io/badge/SE203233-HCMC-0A0A0A?style=flat" alt="FPT HCMC badge" />
     </td>
     <td width="50%" valign="top">
       <strong>🚀 Career Direction</strong><br /><br />
